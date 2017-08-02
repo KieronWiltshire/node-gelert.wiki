@@ -1,4 +1,4 @@
-```
+```JavaScript
 'use strict';
 
 import Permission from 'gelert/build/types/permission';
